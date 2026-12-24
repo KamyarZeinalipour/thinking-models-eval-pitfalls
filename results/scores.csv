@@ -1,0 +1,40 @@
+model,tool,benchmark,metric,setup,score
+Villanova2-15B-A3B,EuroEval 18.0.0,SQuAD (en),F1,server default,4.38
+Villanova2-15B-A3B,EuroEval 18.0.0,FQuAD (fr),F1,server default,1.50
+Villanova2-15B-A3B,EuroEval 18.0.0,GermanQuAD (de),F1,server default,2.95
+Villanova2-15B-A3B,EuroEval 18.0.0,SQuAD-it (it),F1,server default,1.84
+Villanova2-15B-A3B,EuroEval 18.0.0,MultiWikiQA-pt (pt),F1,server default,3.76
+Villanova2-15B-A3B,EuroEval 18.0.0,MLQA-es (es),F1,server default,1.58
+Villanova2-15B-A3B,EuroEval 18.0.0,SQuAD (en),F1,thinking off,80.28
+Villanova2-15B-A3B,EuroEval 18.0.0,FQuAD (fr),F1,thinking off,63.95
+Villanova2-15B-A3B,EuroEval 18.0.0,GermanQuAD (de),F1,thinking off,51.22
+Villanova2-15B-A3B,EuroEval 18.0.0,SQuAD-it (it),F1,thinking off,69.61
+Villanova2-15B-A3B,EuroEval 18.0.0,MultiWikiQA-pt (pt),F1,thinking off,67.90
+Villanova2-15B-A3B,EuroEval 18.0.0,MLQA-es (es),F1,thinking off,60.28
+Villanova2-15B-A3B,EuroEval 18.0.0,CoNLL (en),micro F1,server default,45.76
+Villanova2-15B-A3B,EuroEval 18.0.0,CoNLL (en),micro F1,thinking off,47.96
+Villanova2-15B-A3B,lm-eval 0.4.13,GSM8K 5-shot,flexible-extract,thinking on 256 tokens,72.18
+Villanova2-15B-A3B,lm-eval 0.4.13,GSM8K 5-shot,flexible-extract,thinking on 16384 tokens,92.27
+Villanova2-15B-A3B,lm-eval 0.4.13,GSM8K 5-shot,flexible-extract,thinking on 16384 tokens reasoning parser,17.97
+Villanova2-15B-A3B,lm-eval 0.4.13,GSM8K 0-shot,flexible-extract,thinking on 16384 tokens reasoning parser,84.99
+Villanova2-15B-A3B,lm-eval 0.4.13,GSM8K 5-shot,flexible-extract,thinking off 16384 tokens,89.76
+Villanova2-15B-A3B,lm-eval 0.4.13,MATH-500 4-shot,math_verify,thinking on 256 tokens,18.40
+Villanova2-15B-A3B,lm-eval 0.4.13,MATH-500 4-shot,math_verify,thinking on 16384 tokens,78.80
+Villanova2-15B-A3B,lm-eval 0.4.13,MATH-500 4-shot,math_verify,thinking on 16384 tokens reasoning parser,18.00
+Villanova2-15B-A3B,lm-eval 0.4.13,MATH-500 0-shot,math_verify,thinking on 16384 tokens reasoning parser,62.40
+Villanova2-15B-A3B,lm-eval 0.4.13,MATH-500 4-shot,math_verify,thinking off 16384 tokens,74.40
+Villanova2-15B-A3B,simple-evals prompt and scoring,GPQA diamond,accuracy,thinking on 256 tokens final answer only,2.53
+Villanova2-15B-A3B,simple-evals prompt and scoring,GPQA diamond,accuracy,thinking on 16384 tokens final answer only,33.96
+Villanova2-15B-A3B,simple-evals prompt and scoring,GPQA main,accuracy,thinking on 256 tokens final answer only,2.96
+Villanova2-15B-A3B,simple-evals prompt and scoring,GPQA main,accuracy,thinking on 16384 tokens final answer only,35.88
+Villanova2-15B-A3B,lm-eval 0.4.13,MGSM mean of en de es fr,flexible-extract,thinking on 256 tokens,27.50
+Villanova2-15B-A3B,lm-eval 0.4.13,MGSM mean of en de es fr,flexible-extract,thinking on 16384 tokens,89.10
+Villanova2-15B-A3B,lm-eval 0.4.13,MGSM mean of en de es fr,flexible-extract,thinking on 16384 tokens reasoning parser,78.40
+Villanova2-15B-A3B,lm-eval 0.4.13,MGSM mean of en de es fr,flexible-extract,thinking off 16384 tokens,88.30
+Villanova2-15B-A3B,lm-eval 0.4.13,IFEval,instruction level strict,thinking on,87.29
+Villanova2-15B-A3B,lm-eval 0.4.13,IFEval,instruction level strict,thinking on reasoning parser,85.13
+Villanova2-15B-A3B,lm-eval 0.4.13,IFEval,instruction level strict,thinking off,89.21
+Villanova2-15B-A3B,EuroEval 18.0.0,OrangeSum (fr),chrF3++,server default,1.03
+Villanova2-15B-A3B,EuroEval 18.0.0,OrangeSum (fr),chrF3++,thinking off,35.93
+Villanova2-15B-A3B,EuroEval 18.0.0,CNN/DailyMail (en),chrF3++,server default,36.38
+Villanova2-15B-A3B,EuroEval 18.0.0,CNN/DailyMail (en),chrF3++,thinking off,38.20
