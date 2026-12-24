@@ -34,6 +34,8 @@ The same happens in other languages. EuroEval, reading comprehension, F1:
 | Spanish (MLQA-es) | 1.58 | 60.28 |
 | **Mean** | **2.67** | **65.54** |
 
+Portuguese is not one of the languages listed for this model. Without it, the means are 2.45 and 65.07.
+
 ## Checklist
 
 Before you publish a score for a thinking model, check these six points.
@@ -91,9 +93,11 @@ Villanova2-15B-A3B does this in few-shot chat prompts. On GSM8K with five exampl
 | Empty answers | 1,050 |
 | Empty answers where the last number in the reasoning field is the right result | 977 |
 
-The examples are the main trigger. In the chat template, the example answers have an empty reasoning block, and the model seems to copy that pattern: it answers directly and never closes its own block. Without the examples, the same setup gives 84.99, with 108 empty answers. With thinking off, five examples give 89.76 and no empty answers.
+This comes from three settings together: few-shot examples in chat format, thinking on, and a reasoning parser on the server. The examples show direct answers without reasoning, and the model seems to follow their format: it solves the problem directly, without writing a closing `</think>`. The parser then treats the whole text as reasoning. Changing any one of the three settings solves most of it: 84.99 without the examples (108 empty answers), 89.76 with thinking off (no empty answers), and 92.27 without the parser.
 
-This is a behaviour of the model together with the prompt format, not an error of the tool. It should be visible in every report: count the empty answers and look at the reasoning field before you read the score.
+Other models can also give empty answers in this setup, for another reason. Qwen3.5-9B gets 63.46, with 458 empty answers. In 442 of them, the stop word "Question:" of the task appeared inside the reasoning and ended the answer too early.
+
+So count the empty answers and look at the reasoning field before you read the score.
 
 ## What to publish with a score
 
